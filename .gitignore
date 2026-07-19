@@ -34,3 +34,170 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ============================================
+# Dependencies
+# ============================================
+
+/node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+
+# ============================================
+# Next.js: generated build files
+# ============================================
+
+/.next/
+/out/
+/build/
+
+
+# ============================================
+# Tests, reports, temporary caches
+# ============================================
+
+/coverage/
+*.tsbuildinfo
+.eslintcache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# ============================================
+# Environment variables, API keys and secrets
+# ============================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+
+# ============================================
+# Deployment
+# ============================================
+
+/.vercel/
+
+
+# ============================================
+# AI / LLM / Machine Learning
+# Local models, weights, caches and artifacts
+# ============================================
+
+# Model weights and checkpoints
+*.gguf
+*.ggml
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
+*.h5
+*.hdf5
+*.keras
+*.mlmodel
+*.mlpackage
+
+# Important: do NOT add *.bin here.
+# In a Next.js project .bin files may belong to dependencies,
+# and API code/configuration could reference them.
+
+# Local model folders
+/models/
+/model/
+/local_models/
+/pretrained_models/
+/checkpoints/
+/weights/
+
+# Caches: Hugging Face, PyTorch, Transformers
+/.cache/
+/.huggingface/
+/hf_cache/
+/transformers_cache/
+/torch_cache/
+
+# RAG, embeddings and vector databases
+/chroma/
+/chroma_db/
+/chroma_data/
+/vectorstore/
+/vector_db/
+/embeddings/
+/faiss_index/
+/lancedb/
+/qdrant_storage/
+/weaviate_data/
+*.faiss
+*.index
+*.sqlite
+*.sqlite3
+*.db
+
+# Experiments, training and generated AI artifacts
+/wandb/
+/mlruns/
+/runs/
+/experiments/
+/training_runs/
+/outputs/
+/artifacts/
+*.tensorboard
+events.out.tfevents.*
+
+# Local AI-tool logs, prompt histories and chat records
+/ai-logs/
+/llm-logs/
+/prompt-history/
+/conversations/
+/chat-history/
+*.trace
+
+# Optional: local data sets.
+# Remove these three entries if data/ is intended
+# to contain versioned game/site data.
+/datasets/
+/data/raw/
+/data/processed/
+*.parquet
+*.arrow
+*.npy
+*.npz
+
+
+# ============================================
+# Local instructions for AI coding agents
+# ============================================
+
+CLAUDE.local.md
+AGENTS.local.md
+.cursor/rules.local/
+.cursorrules.local
+
+
+# ============================================
+# IDE and operating system
+# ============================================
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
